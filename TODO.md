@@ -94,9 +94,9 @@ this server side.)
 2) Think about adding proxy support for pwclient. (For an example, see the
 python-bugzilla client [1].) For now, I use this wrapper:
 
-#!/bin/sh
-export LD_PRELOAD=libproxychains.so.3
-exec ${HOME}/bin/pwclient.py "$@"
+	#!/bin/sh
+	export LD_PRELOAD=libproxychains.so.3
+	exec ${HOME}/bin/pwclient.py "$@"
 
 ### More input from Daniel
 
