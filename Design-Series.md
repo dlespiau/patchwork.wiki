@@ -8,7 +8,7 @@
 
 	- id
 	- name/title (subject of the cover letter, or first patch title if no cover letter)
-        - version (one integer)
+	- version (one integer)
 	- number of patches
 	- root_msgid (see comment and usage in current code)
 	- cover_letter (optional, the description of the series that can be sent at the same time on the mailing as the root message)
