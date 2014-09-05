@@ -75,10 +75,51 @@ A dumping ground for now, needs some organisation.
   - allow manual bundling through the xml-rpc interface, with support in the
     pwclient cli tool -> I want to remove Bundling in favour of automatic
     Series
+  - grab a full series/patch from pwclient
 * Tag?
   - Mark patches Cc: stages and have a way to track them?
   - Things like "RFC" shouldn't be in the state list and probably not shown by
-    default in the list of pending patches needed review
+    default in the list of pending patches needed review (Daniel: Yeah, RFC patches could get autodeprecated. That would make patches tagged as RFC a bit more useful for high-level design discusssions since they wouldn't clog patchwork any more)
 
-== Done
+
+
+
+### More input from Jani
+
+1) Auto obsolete patches after they get old. If the patch didn't get
+merged in 3-6 months, it's not going to get merged. (This could be
+scripted if the RPC interface was better, but I wouldn't mind having
+this server side.)
+
+2) Think about adding proxy support for pwclient. (For an example, see the
+python-bugzilla client [1].) For now, I use this wrapper:
+
+#!/bin/sh
+export LD_PRELOAD=libproxychains.so.3
+exec ${HOME}/bin/pwclient.py "$@"
+
+### More input from Daniel
+
+I think one fairly immediate thing we could do which should have an
+extremely low false-positive ratio is deprecate any patch when there
+is an in-reply-to of a new patch to that old patch. And it needs to do
+that with arbitrary nesting in case of discussions.
+
+The only problem is that without a cover letter git send all patches
+in a series as a reply to the first one, so we'd need to filter that
+out. But that should be possible by detecting the n/m sequence.
+
+One awesome feature would be an automatic Superseedes: and Discussion:
+link added to the patchwork patch. The first one would link to a
+stable mail archive by msg id of the previous version of that patch,
+the 2nd to the discussion of the current patch (cover letter maybe
+even). E.g.
+
+Extend that to tags in general, i.e. everything that looks like a Mail
+header in the body of a reply. We have Bugzilla: References: and
+OTC-Jira:, vpg uses gerrit review tags and there's piles of other
+stuff floating around.
+
+
+### Done
   - remove signature automatically
