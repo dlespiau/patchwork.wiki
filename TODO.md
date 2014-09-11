@@ -8,8 +8,9 @@ A dumping ground for now, needs some organisation.
   - Series command in pwclient
   - Way to know when a series has been fully posted (including all patches) to
     be handed over some testing infrastructure (that could be a simple script)
-  - series as a foreign key of Patches
-  - remove Bundles
+  - Series as a foreign key of Patches
+  - What to do with Bundles?
+  - Do we need an alternate view of all patches (like today?)
 * ml -> patchwork communication
   - If someone answers a patch with a r-b tag -> mark patch as reviewed
   - If someone answers patch 0/ -> mark patches as reviewed.
