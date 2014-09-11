@@ -29,8 +29,7 @@ A dumping ground for now, needs some organisation.
     do.
   - Prevent the merge of a patch not marked as reviewed?
   - "drm/i915: Gen2/3 C3 wakeup stuff" -> rb on cover letter -> series rb
-  - r-b in the commit when sending the patch -> patch rb
-  - have a way to discard a series by answering the root mail of a series
+  - have a way to discard a series by answering its root mail
   - Make sure patches sent from a separate person than the patch author is
     correctly attributed (From: in the body of the message)
 * patchwork -> ml communication
