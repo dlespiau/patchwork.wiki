@@ -34,28 +34,27 @@ A dumping ground for now, needs some organisation.
     correctly attributed (From: in the body of the message)
 * patchwork -> ml communication
   - If a patch/series is reviewed, send Reviewed-by tag to ml
-  - Allow reviewing in the browser and send a mail with the comments
+  - Allow reviewing in the browser and send a mail with the comments (big task, somewhat hand-wavy)
   - When the patch is merged, send a notification on the ml
 * patchwork
   - Store r-b/ack-b tags in the db so we can get an "augmented" patch out of
     patchwork, eg. patch is posted on the ml, someone answers with a r-b -> we
-    can get
+    can get (already there?)
   - Full visual overhaul
   - Full usabiliy ovherhaul (user testing?)
   - A way to visualize people review load (number of patches pending, number of
     patches reviewed the last n weeks/last month)
-  - Separate the commit message for the "Comment" table? they are different and
+  - Visually separate the commit message for the "Comment"? they are different and
     atm all comments show up before the unified diff
+  - Pull the unified diff at the top of the patch page
   - LDAP support for user authentication.
 * Review
   - Rename Delegate to Reviewer?
   - A better way to delegate Series to any registered user
   - Assign series with pwclient
   - assignment/due dates for review
-  - auto-poke mail to reviewer+author+manger on overdue review (configurable
+  - auto-poke mail to reviewer+author+manager on overdue review (configurable
     number of days)
-  - free-form text to track progress -> No? the db can track that instead of a
-    free form text area
   - Notification to the maintainers when a series is fully reviewed?
   - Make a diff between versions of a series?
 * Bugs
@@ -72,11 +71,9 @@ A dumping ground for now, needs some organisation.
     pwclient and xml-rpc. This allows for powerful scripting. -> Be more
     precise, go through what we want here
   - allow manual bundling through the xml-rpc interface, with support in the
-    pwclient cli tool -> I want to remove Bundling in favour of automatic
-    Series
-  - grab a full series/patch from pwclient
-* Tag?
-  - Mark patches Cc: stages and have a way to track them?
+    pwclient cli tool -> Automatic creation of Series would alleviate this
+  - grab a full series from pwclient
+* States
   - Things like "RFC" shouldn't be in the state list and probably not shown by
     default in the list of pending patches needed review (Daniel: Yeah, RFC patches could get autodeprecated. That would make patches tagged as RFC a bit more useful for high-level design discusssions since they wouldn't clog patchwork any more)
 
