@@ -15,8 +15,7 @@ A dumping ground for now, needs some organisation.
   - If someone answers a patch with a r-b tag -> mark patch as reviewed
   - If someone answers patch 0/ -> mark patches as reviewed.
   - auto-supersede according to patch subject and in-line revision
-  - auto-bundling for threads, even for follow-up patches in-reply-to the
-    same thread.
+  - Automatic creation of Series objects (See Series section above and https://github.com/dlespiau/patchwork/tree/20140831-series-experiment)  
   - Ensure patches that have been merged get marked as such automatically.
     OpenEmbedded is using the pre-push hooks that are supposed to do this, but
     if the patch has changed even slightly during merging, the hook script won't
