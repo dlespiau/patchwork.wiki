@@ -42,6 +42,7 @@ A dumping ground for now, needs some organisation.
     can get (already there?)
   - Full visual overhaul
   - Full usabiliy ovherhaul (user testing?)
+  - Search a message by message ID.
   - A way to visualize people review load (number of patches pending, number of
     patches reviewed the last n weeks/last month)
   - Visually separate the commit message for the "Comment"? they are different and
