@@ -42,7 +42,20 @@ A dumping ground for now, needs some organisation.
     can get (already there?)
   - Full visual overhaul
   - Full usabiliy ovherhaul (user testing?)
-  - Search a message by message ID.
+  - Search a message by message ID (from Jani)
+
+	See https://lkml.kernel.org/ - it allows you to link to patchwork
+	patches by message-id, e.g. [1]. Would be nice to have this feature in
+	patchwork itself, so you could do e.g. [2].
+
+	I'd generally like to be able to refer to patches by their message-id
+	all over, so I can easily find the patch in my email. (I already have
+	the other direction covered, a couple of key presses in my MUA and I
+	have the patchwork link in cut buffer. Or commit id.)
+
+	[1] http://lkml.kernel.org/p/1413580403-16225-1-git-send-email-jani.nikula@intel.com 
+	[2] http://patchwork.freedesktop.org/mid/1413891637-6453-1-git-send-email-jani.nikula@intel.com
+
   - A way to visualize people review load (number of patches pending, number of
     patches reviewed the last n weeks/last month)
   - Visually separate the commit message for the "Comment"? they are different and
