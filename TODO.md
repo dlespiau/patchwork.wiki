@@ -62,6 +62,7 @@ A dumping ground for now, needs some organisation.
     atm all comments show up before the unified diff
   - Pull the unified diff at the top of the patch page
   - LDAP support for user authentication.
+  - Automatic deprecation of patches (based on time). Could also mark patches as "needs work" when it doesn't apply anymore on latest drm-intel-nightly
 * Review
   - Rename Delegate to Reviewer?
   - A better way to delegate Series to any registered user
