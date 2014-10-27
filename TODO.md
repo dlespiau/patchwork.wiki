@@ -11,6 +11,7 @@ A dumping ground for now, needs some organisation.
   - Series as a foreign key of Patches
   - What to do with Bundles?
   - Do we need an alternate view of all patches (like today?)
+  - Add a way to express dependencies between series (series 1 depends on series 2 being applied)
 * ml -> patchwork communication
   - If someone answers a patch with a r-b tag -> mark patch as reviewed
   - If someone answers patch 0/ -> mark patches as reviewed.
