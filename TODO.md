@@ -1,22 +1,14 @@
 A dumping ground for now, needs some organisation.
 
 * Series
-  - test when the root message of a series comes after subsequent patches
   - Multiple patches without cover letter
-  - Multiple patches with cover letter
-  - Series view on the UI side
   - Series command in pwclient
   - Way to know when a series has been fully posted (including all patches) to
     be handed over some testing infrastructure (that could be a simple script)
-  - Series as a foreign key of Patches
-  - What to do with Bundles?
-  - Do we need an alternate view of all patches (like today?)
   - Add a way to express dependencies between series (series 1 depends on series 2 being applied)
 * ml -> patchwork communication
-  - If someone answers a patch with a r-b tag -> mark patch as reviewed
   - If someone answers patch 0/ -> mark patches as reviewed.
   - auto-supersede according to patch subject and in-line revision
-  - Automatic creation of Series objects (See Series section above and https://github.com/dlespiau/patchwork/tree/20140831-series-experiment)  
   - Ensure patches that have been merged get marked as such automatically.
     OpenEmbedded is using the pre-push hooks that are supposed to do this, but
     if the patch has changed even slightly during merging, the hook script won't
@@ -28,7 +20,6 @@ A dumping ground for now, needs some organisation.
 
     Need example patches to characterize the failure cases and see what we can
     do.
-  - Prevent the merge of a patch not marked as reviewed?
   - "drm/i915: Gen2/3 C3 wakeup stuff" -> rb on cover letter -> series rb
   - have a way to discard a series by answering its root mail
   - Make sure patches sent from a separate person than the patch author is
@@ -41,8 +32,6 @@ A dumping ground for now, needs some organisation.
   - Store r-b/ack-b tags in the db so we can get an "augmented" patch out of
     patchwork, eg. patch is posted on the ml, someone answers with a r-b -> we
     can get (already there?)
-  - Full visual overhaul
-  - Full usabiliy ovherhaul (user testing?)
   - Search a message by message ID (from Jani)
 
 	See https://lkml.kernel.org/ - it allows you to link to patchwork
@@ -61,12 +50,9 @@ A dumping ground for now, needs some organisation.
     patches reviewed the last n weeks/last month)
   - Visually separate the commit message for the "Comment"? they are different and
     atm all comments show up before the unified diff
-  - Pull the unified diff at the top of the patch page
   - LDAP support for user authentication.
   - Automatic deprecation of patches (based on time). Could also mark patches as "needs work" when it doesn't apply anymore on latest drm-intel-nightly
 * Review
-  - Rename Delegate to Reviewer?
-  - A better way to delegate Series to any registered user
   - Assign series with pwclient
   - assignment/due dates for review
   - auto-poke mail to reviewer+author+manager on overdue review (configurable
@@ -84,11 +70,7 @@ A dumping ground for now, needs some organisation.
     instance, we can't really have a pwclient waiting for an event (say "a new
     series appeared on the ML") -> Switch to web sockets? (gevent?)
   - Any features added to patchwork server side be accessible through the
-    pwclient and xml-rpc. This allows for powerful scripting. -> Be more
-    precise, go through what we want here
-  - allow manual bundling through the xml-rpc interface, with support in the
-    pwclient cli tool -> Automatic creation of Series would alleviate this
-  - grab a full series from pwclient
+    pwclient
 * States
   - Things like "RFC" shouldn't be in the state list and probably not shown by
     default in the list of pending patches needed review (Daniel: Yeah, RFC patches could get autodeprecated. That would make patches tagged as RFC a bit more useful for high-level design discusssions since they wouldn't clog patchwork any more)
