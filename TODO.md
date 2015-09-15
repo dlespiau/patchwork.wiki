@@ -7,7 +7,6 @@ A dumping ground for now, needs some organisation.
     be handed over some testing infrastructure (that could be a simple script)
   - Add a way to express dependencies between series (series 1 depends on series 2 being applied)
 * ml -> patchwork communication
-  - If someone answers patch 0/ -> mark patches as reviewed.
   - auto-supersede according to patch subject and in-line revision
   - Ensure patches that have been merged get marked as such automatically.
     OpenEmbedded is using the pre-push hooks that are supposed to do this, but
@@ -20,7 +19,6 @@ A dumping ground for now, needs some organisation.
 
     Need example patches to characterize the failure cases and see what we can
     do.
-  - "drm/i915: Gen2/3 C3 wakeup stuff" -> rb on cover letter -> series rb
   - have a way to discard a series by answering its root mail
   - Make sure patches sent from a separate person than the patch author is
     correctly attributed (From: in the body of the message)
