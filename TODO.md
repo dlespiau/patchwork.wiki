@@ -27,9 +27,6 @@ A dumping ground for now, needs some organisation.
   - Allow reviewing in the browser and send a mail with the comments (big task, somewhat hand-wavy)
   - When the patch is merged, send a notification on the ml
 * patchwork
-  - Store r-b/ack-b tags in the db so we can get an "augmented" patch out of
-    patchwork, eg. patch is posted on the ml, someone answers with a r-b -> we
-    can get (already there?)
   - Search a message by message ID (from Jani)
 
 	See https://lkml.kernel.org/ - it allows you to link to patchwork
@@ -49,7 +46,7 @@ A dumping ground for now, needs some organisation.
   - Visually separate the commit message for the "Comment"? they are different and
     atm all comments show up before the unified diff
   - LDAP support for user authentication.
-  - Automatic deprecation of patches (based on time). Could also mark patches as "needs work" when it doesn't apply anymore on latest drm-intel-nightly
+
 * Review
   - Assign series with pwclient
   - assignment/due dates for review
